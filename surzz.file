@@ -1,0 +1,7 @@
+git init                      # start a new repo
+git clone <url>               # copy an existing repo
+git status                    # see what changed
+git add file.c                # stage a file (or `git add .` for all)
+git commit -m "Add sensor read"   # save a snapshot
+git push origin main          # upload commits to the remote
+git pull                      # fetch and merge remote changes
